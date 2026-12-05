@@ -1,0 +1,99 @@
+body{
+    margin: 0; 
+
+    background-color: #FF007F;
+    color: #BAFF29;
+    text-align: center;
+    font-family: "Anton", sans-serif;
+}
+
+.homeSection{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+h1{
+    font-size: 6rem;
+}
+
+.topbar{
+    background-color: #BAFF29;
+    height: 40px;
+
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 0 15px;
+}
+
+
+.title{
+    font-size: 2rem;
+    color: #FF007F;
+}
+
+.links{
+    margin-left: 10px;
+    margin-right: 150px;
+
+    display: flex;
+    gap: 15px;
+
+    font-size: 1.5rem;
+}
+
+.links a{
+    color: #FF007F;
+}
+
+
+.links:hover{
+    color: #BAFF29;
+}
+
+.decorBox{
+    background-color: #BAFF29;
+    color: #FF007F;
+    height: 100px;
+    width:500px;
+    border-radius: 25px;
+
+    font-size: 4rem;
+    align-items: center;    
+
+    margin-left: 30px;
+
+}
+
+.line{
+    width: 750px; 
+    height: 5px;
+    background-color: #BAFF29;
+    border-radius: 40px;
+    margin-left: 30px;
+    margin-top: -70px;
+}
+
+
+h2{
+    font-size: 6rem;
+    color:#BAFF29;
+    -webkit-text-stroke: 0.5px #FF007F;
+
+    margin-top: 100px;
+}
+
+.wave{
+    width: 100%;
+    display:block;
+    margin-top: 180px;
+}
+
+.green-body{
+    background-color: #BAFF29;
+    width: 100vw;
+    height: 200 px;;
+
+}
